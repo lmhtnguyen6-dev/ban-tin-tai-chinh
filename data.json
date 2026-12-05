@@ -1,23 +1,23 @@
 {
-  "cap_nhat_luc": "2026-12-04 09:42:14",
+  "cap_nhat_luc": "2026-12-05 16:58:33",
   "so_tin": 30,
   "tin": [
     {
-      "tieu_de": "Kho uranium làm giàu cao của Iran ở đâu sau cuộc không kích của Mỹ, Israel?",
-      "chu_de": "Địa chính trị",
-      "nguon": "CafeF Tài chính quốc tế",
+      "tieu_de": "Ngày 5/12, gửi dưới 300 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 07:21",
-      "link": "https://cafef.vn/kho-uranium-lam-giau-cao-cua-iran-o-dau-sau-cuoc-khong-kich-cua-my-israel-188261204070115223.chn",
-      "diem": 62.0,
-      "khan_cap": true
+      "thoi_gian": "2026-12-05 14:56",
+      "link": "https://cafef.vn/ngay-5-12-gui-duoi-300-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261205145744723.chn",
+      "diem": 44.2,
+      "khan_cap": false
     },
     {
       "tieu_de": "NHNN: Tăng trưởng tín dụng đến cuối tháng 11 đạt 14,4%",
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/nhnn-tang-truong-tin-dung-den-cuoi-thang-11-dat-144-2026122214133130.htm",
       "diem": 44.0,
       "khan_cap": false
@@ -27,7 +27,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/co-phieu-roi-ve-menh-gia-ba-nguoi-than-cua-chu-tich-bac-a-bank-dang-ky-ban-gan-15-trieu-co-phieu-202612215105439.htm",
       "diem": 42.0,
       "khan_cap": false
@@ -37,7 +37,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/infographic-buc-tranh-kinh-te-11-thang-fdi-tang-70-giai-ngan-von-dau-tu-cong-tang-20-so-voi-cung-ky-202612473758510.htm",
       "diem": 42.0,
       "khan_cap": false
@@ -47,7 +47,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/pho-thong-doc-nhnn-se-thuc-hien-hoan-doi-ngoai-te-bo-sung-gan-50000-ty-ho-tro-thanh-khoan-cuoi-nam-2026122161818571.htm",
       "diem": 40.0,
       "khan_cap": false
@@ -57,7 +57,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/shb-niem-yet-thanh-cong-229-trieu-sgd-trai-phieu-tai-singapore-2026122112514976.htm",
       "diem": 40.0,
       "khan_cap": false
@@ -67,9 +67,29 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/thu-truong-bo-tai-chinh-da-kiem-soat-duoc-lam-phat-nhung-dong-thoi-giu-duoc-tang-truong-hai-con-so-202612311033691.htm",
       "diem": 38.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "NHNN hoán đổi hết 2 tỷ USD, bổ sung gần 49.000 tỷ đồng cho hệ thống ngân hàng",
+      "chu_de": "Chính sách",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/nhnn-hoan-doi-het-2-ty-usd-bo-sung-gan-49000-ty-dong-cho-he-thong-ngan-hang-2026124155852910.htm",
+      "diem": 36.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Một cổ phiếu ngân hàng tăng hơn 51% chỉ sau 8 phiên",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/mot-co-phieu-ngan-hang-tang-hon-51-chi-sau-8-phien-202612410305452.htm",
+      "diem": 36.0,
       "khan_cap": false
     },
     {
@@ -77,7 +97,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/nam-a-bank-du-hon-17-so-co-phieu-chao-ban-tiep-tuc-chao-ban-cho-4-nha-dau-tu-to-chuc-202612216934719.htm",
       "diem": 36.0,
       "khan_cap": false
@@ -87,18 +107,8 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/26-co-phieu-ngan-hang-bien-dong-ra-sao-trong-11-thang-qua-20261127232133765.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "NHNN tiếp tục hoán đổi 2 tỷ USD, sắp bơm thêm gần 49.000 tỷ đồng",
-      "chu_de": "Chính sách",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/nhnn-tiep-tuc-hoan-doi-2-ty-usd-sap-bom-them-gan-49000-ty-dong-20261130185837824.htm",
       "diem": 36.0,
       "khan_cap": false
     },
@@ -107,29 +117,19 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/dragon-capital-de-xuat-viet-nam-thu-nghiem-phat-hanh-trai-phieu-panda-dim-sum-202611288739987.htm",
       "diem": 36.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ngân hàng vẫn cho vay lãi suất bình quân vượt 10% một năm",
+      "tieu_de": "Doanh thu bất động sản TP HCM tăng hơn 11%",
       "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
+      "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/ngan-hang-van-cho-vay-lai-suat-binh-quan-vuot-10-mot-nam-20261130211515985.htm",
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/doanh-thu-bat-dong-san-tp-hcm-tang-hon-11-202612416225468.htm",
       "diem": 34.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Ồ ạt nhận lời mời bắt đáy chứng khoán",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VnExpress Kinh doanh",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-04 06:00",
-      "link": "https://vnexpress.net/o-at-nhan-loi-moi-bat-day-chung-khoan-5151655.html",
-      "diem": 33.0,
       "khan_cap": false
     },
     {
@@ -137,7 +137,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/ty-gia-usd-ngan-hang-len-cao-nhat-tu-truoc-toi-nay-2026123152020641.htm",
       "diem": 32.0,
       "khan_cap": false
@@ -147,7 +147,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/ty-gia-usdvnd-lien-ngan-hang-tang-dot-bien-ap-luc-den-tu-dau-2026123121245366.htm",
       "diem": 32.0,
       "khan_cap": false
@@ -157,7 +157,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/techcombank-huy-dong-khoan-vay-hop-von-quoc-te-145-ty-usd-tu-28-dinh-che-tai-chinh-2026122204524399.htm",
       "diem": 32.0,
       "khan_cap": false
@@ -167,28 +167,68 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/cac-ngan-hang-day-manh-dau-tu-cong-nghe-de-toi-uu-von-truoc-tieu-chuan-moi-tu-thong-tu-50-2026121161456311.htm",
       "diem": 32.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ngày 3/12, gửi dưới 200 triệu đồng 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "tieu_de": "6 nhà đầu tư sắp chi gần 18.000 tỷ đồng mua cổ phiếu Vietcombank với giá 49.815 đồng",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-03 15:57",
-      "link": "https://cafef.vn/ngay-3-12-gui-duoi-200-trieu-dong-1-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261203155900561.chn",
-      "diem": 31.2,
+      "thoi_gian": "2026-12-05 06:01",
+      "link": "https://cafef.vn/6-nha-dau-tu-sap-chi-gan-18000-ty-dong-mua-co-phieu-vietcombank-voi-gia-49815-dong-188261205010216528.chn",
+      "diem": 30.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ông Macaire Alexandre – Giám đốc tài chính tập đoàn Techcombank sẽ làm Tổng giám đốc ngân hàng mới tại VIFC",
+      "tieu_de": "Cà Mau kiểm điểm lãnh đạo 17 cơ quan giải ngân vốn đầu tư công thấp",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 10:33",
+      "link": "https://cafef.vn/ca-mau-kiem-diem-lanh-dao-17-co-quan-giai-ngan-von-dau-tu-cong-thap-188261205090639741.chn",
+      "diem": 30.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Thương vụ 'bom tấn' cuối năm của Vietcombank: Huy động hơn 17.800 tỷ, SCIC lần đầu rót 5.000 tỷ mua cổ phần",
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/ong-macaire-alexandre-giam-doc-tai-chinh-tap-doan-techcombank-se-lam-tong-giam-doc-ngan-hang-moi-tai-vifc-2026122143332840.htm",
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/thuong-vu-bom-tan-cuoi-nam-cua-vietcombank-huy-dong-hon-17800-ty-scic-lan-dau-rot-5000-ty-mua-co-phan-202612593455277.htm",
+      "diem": 30.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Chủ tịch HDBank: Không đánh đổi chất lượng tài sản để chạy theo thị phần trong năm 2027",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/chu-tich-hdbank-khong-danh-doi-chat-luong-tai-san-de-chay-theo-thi-phan-trong-nam-2027-202612411321132.htm",
+      "diem": 30.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "HDBank tiếp tục dẫn đầu về quản trị công ty theo chuẩn ASEAN, khẳng định uy tín trên thị trường vốn quốc tế",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/hdbank-tiep-tuc-dan-dau-ve-quan-tri-cong-ty-theo-chuan-asean-khang-dinh-uy-tin-tren-thi-truong-von-quoc-te-202612410151707.htm",
+      "diem": 30.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Ông Macaire Alexandre – Giám đốc tài chính tập đoàn Techcombank được đề xuất làm Tổng Giám đốc ngân hàng mới tại VIFC",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 16:58",
+      "link": "https://vietnambiz.vn/ong-macaire-alexandre-giam-doc-tai-chinh-tap-doan-techcombank-duoc-de-xuat-lam-tong-giam-doc-ngan-hang-moi-tai-vifc-2026122143332840.htm",
       "diem": 30.0,
       "khan_cap": false
     },
@@ -197,7 +237,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/dien-dan-dau-tu-viet-nam-2027-vif-2027-sap-dien-ra-tai-tp-hcm-tu-cau-truc-von-tang-truong-den-chien-luoc-phan-bo-tai-san-2026121113237523.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -207,18 +247,8 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/ngan-hang-nao-la-chu-no-lon-nhat-cua-cac-doanh-nghiep-bat-dong-san-tren-san-20261130132612748.htm",
-      "diem": 30.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Techcombank được thông qua kế hoạch thành lập ngân hàng tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC)",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/techcombank-duoc-thong-qua-ke-hoach-thanh-lap-ngan-hang-tai-trung-tam-tai-chinh-quoc-te-viet-nam-vifc-202612191620677.htm",
       "diem": 30.0,
       "khan_cap": false
     },
@@ -227,7 +257,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/tang-truong-grdp-uoc-tinh-ca-nam-2026-cua-34-tinh-thanh-20-dia-phuong-tang-hai-con-so-ha-noi-tp-hcm-thang-hang-2026123235051150.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -237,7 +267,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/bo-truong-bo-tai-chinh-3134-dia-phuong-uoc-tang-truong-grdp-tu-10-tro-len-trong-quy-iv-20261221295753.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -247,59 +277,29 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
+      "thoi_gian": "2026-12-05 16:58",
       "link": "https://vietnambiz.vn/thu-tuong-kha-nang-dat-muc-tieu-tang-truong-hai-chu-so-la-hien-huu-2026122103431383.htm",
       "diem": 30.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
+      "tieu_de": "Cải cách kiểm tra thuế 2026–2030: Doanh nghiệp, hộ kinh doanh cần chuẩn bị gì?",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-20261236461360.htm",
+      "thoi_gian": "2026-12-05 10:00",
+      "link": "https://cafef.vn/cai-cach-kiem-tra-thue-20262030-doanh-nghiep-ho-kinh-doanh-can-chuan-bi-gi-188261205083832229.chn",
+      "diem": 28.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "20 địa phương dự kiến tăng trưởng hai con số, động lực đến từ đâu?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-05 14:40",
+      "link": "https://cafef.vn/20-dia-phuong-du-kien-tang-truong-hai-con-so-dong-luc-den-tu-dau-188261205132739023.chn",
       "diem": 28.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Xuất siêu hơn 4 tỷ USD trong tháng 11, thâm hụt thương mại giảm còn gần 8 tỷ USD",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/xuat-sieu-hon-4-ty-usd-trong-thang-11-tham-hut-thuong-mai-giam-con-gan-8-ty-usd-2026123102639404.htm",
-      "diem": 28.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Nửa đầu tháng 11 tiếp tục xuất siêu, thâm hụt cả năm dự báo giảm về 7 - 10 tỷ USD",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-04 09:42",
-      "link": "https://vietnambiz.vn/nua-dau-thang-11-tiep-tuc-xuat-sieu-tham-hut-ca-nam-du-bao-giam-ve-7-10-ty-usd-20261122102555887.htm",
-      "diem": 28.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Ngân hàng lớn nhất Việt Nam sắp trả cổ tức, chốt quyền vào tuần tới",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-03 14:56",
-      "link": "https://cafef.vn/ngan-hang-lon-nhat-viet-nam-sap-tra-co-tuc-chot-quyen-vao-tuan-toi-188261203145735716.chn",
-      "diem": 26.4,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Việt Nam có thể cần huy động 1.500 tỷ USD trong 5 năm tới",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-04 07:35",
-      "link": "https://cafef.vn/viet-nam-co-the-can-huy-dong-1500-ty-usd-trong-5-nam-toi-18826120406591332.chn",
-      "diem": 26.2,
       "khan_cap": false
     }
   ]
