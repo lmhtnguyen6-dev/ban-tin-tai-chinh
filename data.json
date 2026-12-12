@@ -1,305 +1,305 @@
 {
-  "cap_nhat_luc": "2026-12-12 00:22:55",
+  "cap_nhat_luc": "2026-12-12 23:16:14",
   "so_tin": 30,
   "tin": [
     {
-      "tieu_de": "Chính phủ yêu cầu NHNN xây dựng kịch bản tín dụng năm 2027, không để lãi suất tăng đột biến",
-      "chu_de": "Chính sách",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/chinh-phu-yeu-cau-nhnn-xay-dung-kich-ban-tin-dung-nam-2027-khong-de-lai-suat-tang-dot-bien-2026129102954293.htm",
-      "diem": 48.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Cổ phiếu HNX chuyển sang HoSE sẽ có biên độ 7%",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VnExpress Kinh doanh",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-11 19:39",
-      "link": "https://vnexpress.net/co-phieu-hnx-chuyen-sang-hose-se-co-bien-do-7-5155186.html",
-      "diem": 46.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Vượt MB và Techcombank cộng lại, cổ phiếu Sacombank thành cổ phiếu ngân hàng được các quỹ nắm giữ nhiều nhất",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/vuot-mb-va-techcombank-cong-lai-co-phieu-sacombank-thanh-co-phieu-ngan-hang-duoc-cac-quy-nam-giu-nhieu-nhat-2026121115737557.htm",
-      "diem": 44.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Người thân bà Thái Hương bán xong 7 triệu cổ phiếu BAB, tiếp tục đăng ký thoái vốn",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/nguoi-than-ba-thai-huong-ban-xong-7-trieu-co-phieu-bab-tiep-tuc-dang-ky-thoai-von-2026129101320647.htm",
-      "diem": 44.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Ba cổ phiếu ngân hàng có thể vắng mặt tại bảng chính của HOSE sau đợt chuyển sàn",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/ba-co-phieu-ngan-hang-co-the-vang-mat-tai-bang-chinh-cua-hose-sau-dot-chuyen-san-2026128124833219.htm",
-      "diem": 44.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Phó Thống đốc: NHNN sẽ sớm trình chính sách hỗ trợ lãi suất 2% cho các dự án xanh, tuần hoàn",
-      "chu_de": "Chính sách",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/pho-thong-doc-nhnn-se-som-trinh-chinh-sach-ho-tro-lai-suat-2-cho-cac-du-an-xanh-tuan-hoan-202612915648394.htm",
-      "diem": 42.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Ngân hàng hút hơn 38.000 tỷ đồng trái phiếu trong tháng 11, lãi suất bình quân 9,2%",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/ngan-hang-hut-hon-38000-ty-dong-trai-phieu-trong-thang-11-lai-suat-binh-quan-92-2026121174859319.htm",
-      "diem": 40.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Dư địa chính sách tiền tệ Việt Nam trước khả năng Fed tiếp tục tăng lãi suất",
-      "chu_de": "Fed",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/du-dia-chinh-sach-tien-te-viet-nam-truoc-kha-nang-fed-tiep-tuc-tang-lai-suat-2026129182757517.htm",
-      "diem": 37.4,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Fed tăng lãi suất, dòng vốn có thể tiếp tục bị rút khỏi các thị trường mới nổi",
-      "chu_de": "Fed",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/fed-tang-lai-suat-dong-von-co-the-tiep-tuc-bi-rut-khoi-cac-thi-truong-moi-noi-20261210103026584.htm",
-      "diem": 37.4,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "TP HCM đặt mục tiêu tăng trưởng trên 10,4% năm 2027",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô, VnExpress Kinh doanh",
-      "so_nguon": 2,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/tp-hcm-dat-muc-tieu-tang-truong-tren-104-nam-2027-2026129143730616.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "KienlongBank nói gì khi cổ phiếu tăng trần 5 phiên liên tiếp?",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/kienlongbank-noi-gi-khi-co-phieu-tang-tran-5-phien-lien-tiep-20261210222456394.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Lượng đặt mua giảm 73% từ đỉnh: Đằng sau chuỗi tăng trần của cổ phiếu KienlongBank",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/luong-dat-mua-giam-73-tu-dinh-dang-sau-chuoi-tang-tran-cua-co-phieu-kienlongbank-2026129172341432.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Một cổ phiếu ngân hàng liên tục tăng trần, lên cao nhất 4 năm",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/mot-co-phieu-ngan-hang-lien-tuc-tang-tran-len-cao-nhat-4-nam-202612811405608.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "'Các đại dự án thúc đẩy tăng trưởng GDP, nhưng không nên ồ ạt'",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/cac-dai-du-an-thuc-day-tang-truong-gdp-nhung-khong-nen-o-at-2026128193333770.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "SHB được NHNN chấp thuận tăng vốn lên 53.228 tỷ đồng",
-      "chu_de": "Chính sách",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/shb-duoc-nhnn-chap-thuan-tang-von-len-53228-ty-dong-202612111195421.htm",
-      "diem": 34.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Lãi suất cao, tiền trong tài khoản thanh toán của người dân giảm 44.000 tỷ",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/lai-suat-cao-tien-trong-tai-khoan-thanh-toan-cua-nguoi-dan-giam-44000-ty-2026128225925663.htm",
-      "diem": 34.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Ông Trần Ngọc Báu: Xuất khẩu lập đỉnh nhờ AI, năm 2027 khó giữ được tốc độ tăng trưởng như 2026",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/ong-tran-ngoc-bau-xuat-khau-lap-dinh-nho-ai-nam-2027-kho-giu-duoc-toc-do-tang-truong-nhu-2026-2026129235722409.htm",
-      "diem": 34.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Quy định về thu phí thanh toán qua NHNN khi tài khoản ngoại tệ không đủ số dư",
-      "chu_de": "Chính sách",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-11 22:15",
-      "link": "https://cafef.vn/quy-dinh-ve-thu-phi-thanh-toan-qua-nhnn-khi-tai-khoan-ngoai-te-khong-du-so-du-188261211221529907.chn",
-      "diem": 32.2,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Chuyên gia đề xuất thành lập Quỹ bảo lãnh tín dụng quốc gia 20.000 tỷ đồng cho SMEs",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/chuyen-gia-de-xuat-thanh-lap-quy-bao-lanh-tin-dung-quoc-gia-20000-ty-dong-cho-smes-20261210112522144.htm",
-      "diem": 32.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Hai yếu tố gây áp lực lớn lên tỷ giá USD vào cuối năm",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/hai-yeu-to-gay-ap-luc-lon-len-ty-gia-usd-vao-cuoi-nam-20261281253165.htm",
-      "diem": 32.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "HDS mở rộng quy mô hoạt động trước thềm IPO và niêm yết",
+      "tieu_de": "Ngày 12/12, gửi dưới 500 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-11 11:38",
-      "link": "https://cafef.vn/hds-mo-rong-quy-mo-hoat-dong-truoc-them-ipo-va-niem-yet-188261211113814826.chn",
-      "diem": 31.4,
+      "thoi_gian": "2026-12-12 16:35",
+      "link": "https://cafef.vn/ngay-12-12-gui-duoi-500-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261212163738326.chn",
+      "diem": 40.4,
       "khan_cap": false
     },
     {
-      "tieu_de": "Sacombank chốt ngày ứng cử, đề cử nhân sự vào HĐQT nhiệm kỳ mới trong tháng 12",
+      "tieu_de": "Chi cục Hải quan khu vực V: Kim ngạch xuất nhập khẩu vượt 300 tỷ USD",
       "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
+      "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/sacombank-chot-ngay-ung-cu-de-cu-nhan-su-vao-hdqt-nhiem-ky-moi-trong-thang-12-20261210151958762.htm",
-      "diem": 30.0,
+      "thoi_gian": "2026-12-12 16:45",
+      "link": "https://cafef.vn/chi-cuc-hai-quan-khu-vuc-v-kim-ngach-xuat-nhap-khau-vuot-300-ty-usd-188261212150613429.chn",
+      "diem": 26.6,
       "khan_cap": false
     },
     {
-      "tieu_de": "VietinBank cùng loạt đối tác lớn bắt tay kiến tạo tương lai du lịch và thương mại số",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/vietinbank-cung-loat-doi-tac-lon-bat-tay-kien-tao-tuong-lai-du-lich-va-thuong-mai-so-202612914119864.htm",
-      "diem": 30.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "HDBank rời trụ sở chính về Toà tháp Trung tâm Tài chính Sài Gòn Marina",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/hdbank-roi-tru-so-chinh-ve-toa-thap-trung-tam-tai-chinh-sai-gon-marina-2026128231451144.htm",
-      "diem": 30.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Vụ shark Thủy: Viện Kiểm sát khẳng định bất động sản không phải là vật chứng của vụ án",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/vu-shark-thuy-vien-kiem-sat-khang-dinh-bat-dong-san-khong-phai-la-vat-chung-cua-vu-an-2026121019503835.htm",
-      "diem": 30.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "TP Hồ Chí Minh tìm động lực bứt phá, hướng tới tăng trưởng GRDP trên 10,4%",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/tp-ho-chi-minh-tim-dong-luc-but-pha-huong-toi-tang-truong-grdp-tren-104-202612819416735.htm",
-      "diem": 30.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Hà Nội siết quản lý kinh doanh xăng dầu, ngăn chặn đầu cơ, găm hàng dịp Tết",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:22",
-      "link": "https://vietnambiz.vn/ha-noi-siet-quan-ly-kinh-doanh-xang-dau-ngan-chan-dau-co-gam-hang-dip-tet-2026128193724507.htm",
-      "diem": 30.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Xuất khẩu quế, hoa quế thu gần 8.000 tỷ đồng",
+      "tieu_de": "Vietjet nhận giải Thương hiệu hàng không tăng trưởng nhanh nhất 2026",
       "chu_de": "Kinh tế VN",
       "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-12 00:00",
-      "link": "https://vnexpress.net/xuat-khau-que-hoa-que-thu-gan-8-000-ty-dong-5154859.html",
-      "diem": 29.6,
+      "thoi_gian": "2026-12-12 17:00",
+      "link": "https://vnexpress.net/vietjet-nhan-giai-thuong-hieu-hang-khong-tang-truong-nhanh-nhat-2026-5155406.html",
+      "diem": 24.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Cổ phiếu PNJ 'cháy hàng'",
+      "tieu_de": "Việt Nam xuất khẩu dừa hàng đầu thế giới",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 16:09",
+      "link": "https://cafef.vn/viet-nam-xuat-khau-dua-hang-dau-the-gioi-18826121215051065.chn",
+      "diem": 24.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Ngành dừa tìm dư địa tỷ USD từ những phần từng bị bỏ đi",
       "chu_de": "Kinh tế VN",
       "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-11 16:40",
-      "link": "https://vnexpress.net/co-phieu-pnj-chay-hang-5155088.html",
-      "diem": 29.6,
+      "thoi_gian": "2026-12-12 18:11",
+      "link": "https://vnexpress.net/nganh-dua-tim-du-dia-ty-usd-tu-nhung-phan-tung-bi-bo-di-5155441.html",
+      "diem": 23.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Thị trường trái phiếu doanh nghiệp cuối năm 2026: Ngân hàng tiếp tục dẫn sóng",
+      "tieu_de": "Chuyên gia kinh tế WB: Năm 2026 đánh dấu một giai đoạn tăng trưởng đặc biệt tích cực của Việt Nam",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 15:31",
+      "link": "https://cafef.vn/chuyen-gia-kinh-te-wb-nam-2026-danh-dau-mot-giai-doan-tang-truong-dac-biet-tich-cuc-cua-viet-nam-188261212150145153.chn",
+      "diem": 23.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Vietjet nhận giải vàng về phát triển bền vững hai năm liên tiếp",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 14:00",
+      "link": "https://vnexpress.net/vietjet-nhan-giai-vang-ve-phat-trien-ben-vung-hai-nam-lien-tiep-5155399.html",
+      "diem": 22.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Rà soát quy định về việc Nhà nước đặt hàng/giao nhiệm vụ chính trị, không vì lợi nhuận cho DNNN",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 08:35",
+      "link": "https://cafef.vn/ra-soat-quy-dinh-ve-viec-nha-nuoc-dat-hang-giao-nhiem-vu-chinh-tri-khong-vi-loi-nhuan-cho-dnnn-188261212073323764.chn",
+      "diem": 21.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Kênh đào hơn 107 triệu USD, giúp rút ngắn hành trình di chuyển từ hơn 5 giờ xuống 30 phút của Việt Nam đón tin vui",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 14:24",
+      "link": "https://cafef.vn/kenh-dao-hon-107-trieu-usd-giup-rut-ngan-hanh-trinh-di-chuyen-tu-hon-5-gio-xuong-30-phut-cua-viet-nam-don-tin-vui-188261212141243186.chn",
+      "diem": 20.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Từ Beyond Success - Vượt trên thành công tới góc nhìn mới về sự thịnh vượng của VPBank Diamond",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-11 20:24",
-      "link": "https://cafef.vn/thi-truong-trai-phieu-doanh-nghiep-cuoi-nam-2026-ngan-hang-tiep-tuc-dan-song-188261211202438112.chn",
-      "diem": 28.6,
+      "thoi_gian": "2026-12-12 11:00",
+      "link": "https://cafef.vn/tu-beyond-success-vuot-tren-thanh-cong-toi-goc-nhin-moi-ve-su-thinh-vuong-cua-vpbank-diamond-188261212105407239.chn",
+      "diem": 19.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Lãi suất ngân hàng Agribank mới nhất tháng 12/2026: Gửi kỳ hạn nào được hưởng lãi cao nhất?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 06:21",
+      "link": "https://cafef.vn/lai-suat-ngan-hang-agribank-moi-nhat-thang-12-2026-gui-ky-han-nao-duoc-huong-lai-cao-nhat-18826121122234449.chn",
+      "diem": 19.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Techcombank được tôn vinh tại ACGS20 và VNCG50 năm 2026",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 07:37",
+      "link": "https://cafef.vn/techcombank-duoc-ton-vinh-tai-acgs20-va-vncg50-nam-2026-188261212073750792.chn",
+      "diem": 17.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Quảng Trị tìm ‘lời giải bài toán’ nhân lực cho những dự án tỷ USD",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 09:39",
+      "link": "https://cafef.vn/quang-tri-tim-loi-giai-bai-toan-nhan-luc-cho-nhung-du-an-ty-usd-188261212092501904.chn",
+      "diem": 16.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Vàng thế giới phục hồi khi đồng USD và lợi suất trái phiếu Mỹ suy yếu",
+      "chu_de": "Thế giới",
+      "nguon": "Vietstock Thế giới",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 08:38",
+      "link": "http://vietstock.vn/2026/12/vang-the-gioi-phuc-hoi-khi-dong-usd-va-loi-suat-trai-phieu-my-suy-yeu-759-1523347.htm",
+      "diem": 16.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Đề xuất về giao dịch 5 tỷ USD của công ty Nga với một quốc gia: Thứ Moscow muốn nhận không chỉ là vàng",
+      "chu_de": "Địa chính trị",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 18:53",
+      "link": "https://cafef.vn/de-xuat-ve-giao-dich-5-ty-usd-cua-cong-ty-nga-voi-mot-quoc-gia-thu-moscow-muon-nhan-khong-chi-la-vang-188261212180100136.chn",
+      "diem": 14.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Bí ẩn tàu chiến ba thân xuất hiện tại xưởng đóng tàu Trung Quốc",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 20:24",
+      "link": "https://cafef.vn/bi-an-tau-chien-ba-than-xuat-hien-tai-xuong-dong-tau-trung-quoc-188261212195350401.chn",
+      "diem": 14.1,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Trung Quốc phát hiện món đồ giá trị chưa từng thấy trong lăng mộ Tần Thủy Hoàng",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 19:44",
+      "link": "https://cafef.vn/trung-quoc-phat-hien-mon-do-gia-tri-chua-tung-thay-trong-lang-mo-tan-thuy-hoang-188261212145107233.chn",
+      "diem": 13.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Sự thật đằng sau mức lương “ngang giá 1 ổ bánh mì tại Việt Nam” của Jensen Huang",
+      "chu_de": "Địa chính trị",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 22:22",
+      "link": "https://cafef.vn/su-that-dang-sau-muc-luong-ngang-gia-1-o-banh-mi-tai-viet-nam-cua-jensen-huang-188261212195226947.chn",
+      "diem": 12.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Iran đóng cửa eo biển Hormuz đối với tất cả tàu thuyền cập cảng Israel",
+      "chu_de": "Địa chính trị",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 22:14",
+      "link": "https://cafef.vn/iran-dong-cua-eo-bien-hormuz-doi-voi-tat-ca-tau-thuyen-cap-cang-israel-18826121221435732.chn",
+      "diem": 12.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Cụ bà Mỹ trở thành người cao tuổi nhất thế giới",
+      "chu_de": "Thế giới",
+      "nguon": "VnExpress Thế giới",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 22:10",
+      "link": "https://vnexpress.net/cu-ba-my-tro-thanh-nguoi-cao-tuoi-nhat-the-gioi-5155508.html",
+      "diem": 12.5,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Nhân chứng kể lại cảnh bị hất văng như búp bê trong loạt vụ nổ kinh hoàng",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 21:40",
+      "link": "https://cafef.vn/nhan-chung-ke-lai-canh-bi-hat-vang-nhu-bup-be-trong-loat-vu-no-kinh-hoang-188261212214107752.chn",
+      "diem": 12.3,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Trái Đất có thể bị ‘cô lập’ trong vùng rỗng vũ trụ rộng 2 tỷ năm ánh sáng",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 21:13",
+      "link": "https://cafef.vn/trai-dat-co-the-bi-co-lap-trong-vung-rong-vu-tru-rong-2-ty-nam-anh-sang-188261212200303849.chn",
+      "diem": 12.1,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Robot hình người Trung Quốc đấu võ MMA tại cơ sở SpaceX",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 16:09",
+      "link": "https://cafef.vn/robot-hinh-nguoi-trung-quoc-dau-vo-mma-tai-co-so-spacex-1882612121515043.chn",
+      "diem": 12.1,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Gần 30 xe tự lái Waymo vây kín nhà dân như phim viễn tưởng lúc 2 giờ sáng",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 20:37",
+      "link": "https://cafef.vn/gan-30-xe-tu-lai-waymo-vay-kin-nha-dan-nhu-phim-vien-tuong-luc-2-gio-sang-188261212195518956.chn",
+      "diem": 11.9,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Vietjet mở đường bay Nha Trang - Singapore",
+      "chu_de": "Địa chính trị",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 19:30",
+      "link": "https://vnexpress.net/vietjet-mo-duong-bay-nha-trang-singapore-5155473.html",
+      "diem": 11.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Phát hiện Trung Quốc lắp giàn nổi ngoài biển, cách đất liền 27 km, diện tích mặt bằng hơn 1.000 m2, sẵn sàng làm nhiệm vụ đặc biệt",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 14:08",
+      "link": "https://cafef.vn/phat-hien-trung-quoc-lap-gian-noi-ngoai-bien-cach-dat-lien-27-km-dien-tich-mat-bang-hon-1000-m2-san-sang-lam-nhiem-vu-dac-biet-188261212111808945.chn",
+      "diem": 11.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi",
+      "chu_de": "Địa chính trị",
+      "nguon": "VnExpress Thế giới",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 14:11",
+      "link": "https://vnexpress.net/tong-thong-trump-da-den-luc-ong-netanyahu-roi-di-5155280.html",
+      "diem": 11.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Sự quá khích của nhóm thiếu niên trước khi hành hung đầu bếp gốc Hoa",
+      "chu_de": "Thế giới",
+      "nguon": "VnExpress Thế giới",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 18:47",
+      "link": "https://vnexpress.net/su-qua-khich-cua-nhom-thieu-nien-truoc-khi-hanh-hung-dau-bep-goc-hoa-5155465.html",
+      "diem": 11.1,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "3 cánh cửa \"không thể mở được\" trên thế giới",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 18:32",
+      "link": "https://cafef.vn/3-canh-cua-khong-the-mo-duoc-tren-the-gioi-188261212175916532.chn",
+      "diem": 11.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Trung Quốc chế tạo robot từ bánh quy, dùng để cứu người trong thảm họa",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-12 13:35",
+      "link": "https://cafef.vn/trung-quoc-che-tao-robot-tu-banh-quy-dung-de-cuu-nguoi-trong-tham-hoa-188261212122739896.chn",
+      "diem": 11.0,
       "khan_cap": false
     }
   ]
