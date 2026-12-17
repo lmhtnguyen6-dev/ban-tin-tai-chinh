@@ -1,5 +1,5 @@
 {
-  "cap_nhat_luc": "2026-12-16 20:00:06",
+  "cap_nhat_luc": "2026-12-17 14:55:40",
   "so_tin": 30,
   "tin": [
     {
@@ -7,18 +7,8 @@
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính, VietnamBiz Tài chính",
       "so_nguon": 2,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/ncb-cong-bo-danh-sach-nha-dau-tu-dang-ky-mua-co-phieu-rieng-le-tang-von-dieu-le-len-62280-ty-dong-20261216145447887.htm",
-      "diem": 52.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "NHNN tiếp tục hút ròng hơn 25.000 tỷ, lãi suất liên ngân hàng neo cao ở kỳ hạn dài",
-      "chu_de": "Chính sách",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/nhnn-tiep-tuc-hut-rong-hon-25000-ty-lai-suat-lien-ngan-hang-neo-cao-o-ky-han-dai-2026121471258371.htm",
       "diem": 52.0,
       "khan_cap": false
     },
@@ -27,7 +17,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/nhieu-lan-thoai-von-bat-thanh-vietinbank-van-quyet-tam-ban-19-trieu-co-phieu-cang-sai-gon-202612159328185.htm",
       "diem": 48.0,
       "khan_cap": false
@@ -37,7 +27,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/dragon-capital-ly-giai-nguyen-nhan-lai-suat-huy-dong-chua-giam-ngan-hang-it-co-dong-luc-ban-usd-cho-nhnn-20261215801623.htm",
       "diem": 48.0,
       "khan_cap": false
@@ -47,69 +37,19 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/tang-truong-gdp-2027-co-the-dat-10-bds-xay-dung-va-chung-khoan-nhay-cam-voi-chi-phi-von-nhat-2026121423755129.htm",
       "diem": 46.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "tieu_de": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 17:04",
-      "link": "https://cafef.vn/ngay-16-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261216170628034.chn",
-      "diem": 43.6,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Nam A Bank hoàn tất phát hành cổ phiếu riêng lẻ, hướng đến chuẩn quốc tế",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 15:00",
-      "link": "https://cafef.vn/nam-a-bank-hoan-tat-phat-hanh-co-phieu-rieng-le-huong-den-chuan-quoc-te-188261216133641571.chn",
-      "diem": 41.8,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Fed tăng lãi suất: Sức ép tỷ giá và bài toán dòng vốn của Việt Nam năm 2027",
-      "chu_de": "Fed",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/fed-tang-lai-suat-suc-ep-ty-gia-va-bai-toan-dong-von-cua-viet-nam-nam-2027-2026121115553318.htm",
-      "diem": 40.8,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Bộ Nội vụ thông tin đề án cải cách tiền lương, thu nhập bình quân người lao động",
-      "chu_de": "Chính sách",
-      "nguon": "CafeF Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 15:06",
-      "link": "https://cafef.vn/bo-noi-vu-thong-tin-de-an-cai-cach-tien-luong-thu-nhap-binh-quan-nguoi-lao-dong-188261216150702001.chn",
-      "diem": 38.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Vietcap: Muốn GDP tăng 10%, năm 2027 Việt Nam cần từ 6 đến 6,4 triệu tỷ đồng vốn đầu tư",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính, VietnamBiz Vĩ mô",
-      "so_nguon": 2,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/vietcap-muon-gdp-tang-10-nam-2027-viet-nam-can-tu-6-den-64-trieu-ty-dong-von-dau-tu-2026121511152766.htm",
-      "diem": 38.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Fed tăng lãi suất, dòng vốn có thể tiếp tục bị rút khỏi các thị trường mới nổi",
-      "chu_de": "Fed",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/fed-tang-lai-suat-dong-von-co-the-tiep-tuc-bi-rut-khoi-cac-thi-truong-moi-noi-20261210103026584.htm",
-      "diem": 37.4,
+      "thoi_gian": "2026-12-17 08:02",
+      "link": "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn",
+      "diem": 38.2,
       "khan_cap": false
     },
     {
@@ -117,8 +57,18 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính, VnExpress Kinh doanh",
       "so_nguon": 2,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/agribank-ho-tro-30-ty-dong-xay-dung-nha-van-hoa-tai-xa-song-vang-da-nang-20261215211642912.htm",
+      "diem": 36.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Biến động sở hữu tại VIB: Hàng trăm triệu cổ phiếu được sang tay, Beston và Bellmont rời nhóm sở hữu trên 5% vốn",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-17 14:55",
+      "link": "https://vietnambiz.vn/bien-dong-so-huu-tai-vib-hang-tram-trieu-co-phieu-duoc-sang-tay-beston-va-bellmont-roi-nhom-so-huu-tren-5-von-2026121783421739.htm",
       "diem": 36.0,
       "khan_cap": false
     },
@@ -127,7 +77,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/shb-hoan-tra-hon-200-ty-dong-tien-mua-co-phieu-esop-cho-118-nhan-vien-20261216154341565.htm",
       "diem": 36.0,
       "khan_cap": false
@@ -137,7 +87,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/nhnn-tiep-tuc-hoan-doi-toi-da-1-ty-usd-du-kien-bom-them-gan-24500-ty-dong-qua-tet-nguyen-dan-20261216103023813.htm",
       "diem": 36.0,
       "khan_cap": false
@@ -147,39 +97,29 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/thanh-pho-tp-hcm-tin-dung-sat-moc-6-trieu-ty-dong-von-xuat-khau-tang-manh-2026121419530177.htm",
       "diem": 36.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
-      "chu_de": "Chính sách",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-2026121373924899.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "CEO TPBank: Một số doanh nghiệp 'vẽ' báo cáo tài chính, khó qua mặt ngân hàng",
+      "tieu_de": "Hai cổ phiếu ngân hàng tăng trần phiên 17/12: Một mã tăng hơn 20% từ đầu tuần",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 18:43",
-      "link": "https://cafef.vn/ceo-tpbank-mot-so-doanh-nghiep-ve-bao-cao-tai-chinh-kho-qua-mat-ngan-hang-188261216184327018.chn",
-      "diem": 35.0,
+      "thoi_gian": "2026-12-17 14:00",
+      "link": "https://cafef.vn/hai-co-phieu-ngan-hang-tang-tran-phien-17-12-mot-ma-tang-hon-20-tu-dau-tuan-188261217135954281.chn",
+      "diem": 35.2,
       "khan_cap": false
     },
     {
-      "tieu_de": "Mỹ đón thêm tin không vui về lạm phát, khả năng Fed tăng lãi suất trong tháng 1 vọt lên 85%",
-      "chu_de": "Fed",
-      "nguon": "CafeF Tài chính quốc tế",
+      "tieu_de": "Nam A Bank hoàn tất phát hành riêng lẻ 1.320 tỷ đồng: Chi phí gần 24 tỷ, vốn thực thu dưới giá trị sổ sách",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 06:10",
-      "link": "https://cafef.vn/my-don-them-tin-khong-vui-ve-lam-phat-kha-nang-fed-tang-lai-suat-trong-thang-1-vot-len-85-188261216005020218.chn",
-      "diem": 34.3,
+      "thoi_gian": "2026-12-17 14:55",
+      "link": "https://vietnambiz.vn/nam-a-bank-hoan-tat-phat-hanh-rieng-le-1320-ty-dong-chi-phi-gan-24-ty-von-thuc-thu-duoi-gia-tri-so-sach-2026121711446741.htm",
+      "diem": 34.0,
       "khan_cap": false
     },
     {
@@ -187,19 +127,29 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chay-chi-tieu-ban-cheo-san-pham-2026121410549662.htm",
       "diem": 34.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ông Trần Ngọc Báu: Xuất khẩu lập đỉnh nhờ AI, năm 2027 khó giữ được tốc độ tăng trưởng như 2026",
+      "tieu_de": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
       "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/ong-tran-ngoc-bau-xuat-khau-lap-dinh-nho-ai-nam-2027-kho-giu-duoc-toc-do-tang-truong-nhu-2026-2026129235722409.htm",
-      "diem": 34.0,
+      "thoi_gian": "2026-12-17 07:00",
+      "link": "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
+      "diem": 33.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Dự toán thu từ đất năm 2027 tăng hơn 220.000 tỷ đồng, ngân hàng có thể chịu thêm áp lực thanh khoản",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-17 14:55",
+      "link": "https://vietnambiz.vn/du-toan-thu-tu-dat-nam-2027-tang-hon-220000-ty-dong-ngan-hang-co-the-chiu-them-ap-luc-thanh-khoan-20261217132836982.htm",
+      "diem": 32.0,
       "khan_cap": false
     },
     {
@@ -207,7 +157,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/huy-dong-rong-hon-20000-ty-dong-trai-phieu-trong-thang-11-cac-ngan-hang-chuan-bi-nguon-luc-cho-nam-2027-20261216142429134.htm",
       "diem": 32.0,
       "khan_cap": false
@@ -217,49 +167,49 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/nganh-ngan-hang-2026-ap-luc-thanh-khoan-bao-phu-he-thong-nhieu-manh-ghep-moi-xuat-hien-2026121611530448.htm",
       "diem": 32.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
+      "tieu_de": "Vietcap: Muốn GDP tăng 10%, năm 2027 Việt Nam cần từ 6 đến 6,4 triệu tỷ đồng vốn đầu tư",
       "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
+      "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-2026121516218655.htm",
+      "thoi_gian": "2026-12-17 14:55",
+      "link": "https://vietnambiz.vn/vietcap-muon-gdp-tang-10-nam-2027-viet-nam-can-tu-6-den-64-trieu-ty-dong-von-dau-tu-2026121511152766.htm",
       "diem": 32.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Quảng Ngãi yêu cầu giải ngân 100% vốn đầu tư công năm 2026",
-      "chu_de": "Chính sách",
-      "nguon": "CafeF Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-16 14:38",
-      "link": "https://cafef.vn/quang-ngai-yeu-cau-giai-ngan-100-von-dau-tu-cong-nam-2026-188261216133843378.chn",
-      "diem": 31.6,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Nóng: Ngân hàng Nhà nước hoán đổi thêm 1 tỷ USD phiên 16/12, mở rộng đối tượng tham gia",
-      "chu_de": "Chính sách",
+      "tieu_de": "Vì sao lãi suất cho vay giảm chậm hơn lãi suất huy động?",
+      "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 13:02",
-      "link": "https://cafef.vn/nong-ngan-hang-nha-nuoc-hoan-doi-them-1-ty-usd-phien-16-12-mo-rong-doi-tuong-tham-gia-188261216130758208.chn",
-      "diem": 30.2,
+      "thoi_gian": "2026-12-17 11:43",
+      "link": "https://cafef.vn/vi-sao-lai-suat-cho-vay-giam-cham-hon-lai-suat-huy-dong-188261217120401606.chn",
+      "diem": 31.4,
       "khan_cap": false
     },
     {
-      "tieu_de": "Một thành phố đặt mục tiêu hút 5 tỷ USD vốn FDI, tiến tới trở thành trung tâm tài chính quốc tế và logistics của Đông Nam Á",
+      "tieu_de": "Cổ phiếu ngân hàng được sang tay hàng nghìn tỷ đồng, dòng tiền nào đứng sau?",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Vĩ mô",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 15:30",
-      "link": "https://cafef.vn/mot-thanh-pho-dat-muc-tieu-hut-5-ty-usd-von-fdi-tien-toi-tro-thanh-trung-tam-tai-chinh-quoc-te-va-logistics-cua-dong-nam-a-188261216143239881.chn",
-      "diem": 30.2,
+      "thoi_gian": "2026-12-17 07:48",
+      "link": "https://cafef.vn/co-phieu-ngan-hang-duoc-sang-tay-hang-nghin-ty-dong-dong-tien-nao-dung-sau-188261217074847339.chn",
+      "diem": 30.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Data Talk | The Catalyst: Rót tiền vào đâu năm 2027 khi chu kỳ tăng trưởng mới đang đến?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-17 14:55",
+      "link": "https://vietnambiz.vn/data-talk-the-catalyst-rot-tien-vao-dau-nam-2027-khi-chu-ky-tang-truong-moi-dang-den-2026121782453268.htm",
+      "diem": 30.0,
       "khan_cap": false
     },
     {
@@ -267,7 +217,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/vpbank-muon-rot-3000-ty-dong-tien-mat-lap-ngan-hang-con-tai-vifc-cuoc-dua-cap-phep-them-nong-20261215171542937.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -277,29 +227,79 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
+      "thoi_gian": "2026-12-17 14:55",
       "link": "https://vietnambiz.vn/ong-le-viet-duc-giu-chuc-pho-tong-giam-doc-vietinbank-20261214145736765.htm",
       "diem": 30.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "HDBank dự kiến tăng vốn lên gần 75.000 tỷ đồng",
+      "tieu_de": "TPHCM đặt mục tiêu tăng trưởng ít nhất 10,4% năm 2027",
       "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
+      "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/hdbank-du-kien-tang-von-len-gan-75000-ty-dong-202612121841866.htm",
-      "diem": 30.0,
+      "thoi_gian": "2026-12-17 14:45",
+      "link": "https://cafef.vn/tphcm-dat-muc-tieu-tang-truong-it-nhat-104-nam-2027-188261217133926549.chn",
+      "diem": 29.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Phiên thảo luận 1 tại Vietnam Investment Forum 2027 - TP HCM: Việt Nam đang ở đâu trong chu kỳ kinh tế và những giới hạn tăng trưởng?",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
+      "tieu_de": "Bộ Nội vụ thông tin mới về cải cách tiền lương và thu nhập người lao động",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-16 20:00",
-      "link": "https://vietnambiz.vn/phien-thao-luan-1-tai-vietnam-investment-forum-2027-tp-hcm-viet-nam-dang-o-dau-trong-chu-ky-kinh-te-va-nhung-gioi-han-tang-truong-202612167271466.htm",
-      "diem": 30.0,
+      "thoi_gian": "2026-12-17 09:57",
+      "link": "https://cafef.vn/bo-noi-vu-thong-tin-moi-ve-cai-cach-tien-luong-va-thu-nhap-nguoi-lao-dong-188261217083135223.chn",
+      "diem": 29.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Lộ diện địa phương duy nhất ghi nhận lượng vốn FDI cao kỷ lục: Hơn 20 tỷ USD trong 11 tháng 2026, bỏ xa toàn bộ 33 tỉnh, thành còn lại",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-17 09:27",
+      "link": "https://cafef.vn/lo-dien-dia-phuong-duy-nhat-ghi-nhan-luong-von-fdi-cao-ky-luc-hon-20-ty-usd-trong-11-thang-2026-bo-xa-toan-bo-33-tinh-thanh-con-lai-188261217092840398.chn",
+      "diem": 29.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Ngày 16/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-16 17:04",
+      "link": "https://cafef.vn/ngay-16-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261216170628034.chn",
+      "diem": 27.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Tỷ giá trung tâm lên cao kỷ lục",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-17 12:17",
+      "link": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+      "diem": 27.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Nam A Bank hoàn tất phát hành cổ phiếu riêng lẻ, hướng đến chuẩn quốc tế",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-16 15:00",
+      "link": "https://cafef.vn/nam-a-bank-hoan-tat-phat-hanh-co-phieu-rieng-le-huong-den-chuan-quoc-te-188261216133641571.chn",
+      "diem": 26.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Bảo hiểm PVI đạt doanh thu kỷ lục",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-17 10:00",
+      "link": "https://vnexpress.net/bao-hiem-pvi-dat-doanh-thu-ky-luc-5156916.html",
+      "diem": 25.8,
       "khan_cap": false
     }
   ]
