@@ -1,25 +1,75 @@
 {
-  "cap_nhat_luc": "2026-12-20 14:24:13",
+  "cap_nhat_luc": "2026-12-21 15:07:11",
   "so_tin": 30,
   "tin": [
     {
-      "tieu_de": "Elon Musk thốt lên 'Trung Quốc quá giỏi', gióng cảnh báo Mỹ trước 'ván cược' không thể thua để tránh vỡ nợ",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
+      "tieu_de": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-19 21:45",
-      "link": "https://cafef.vn/elon-musk-thot-len-trung-quoc-qua-gioi-giong-canh-bao-my-truoc-van-cuoc-khong-the-thua-de-tranh-vo-no-188261219201733671.chn",
-      "diem": 57.8,
-      "khan_cap": true
+      "thoi_gian": "2026-12-21 12:02",
+      "link": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
+      "diem": 53.4,
+      "khan_cap": false
     },
     {
-      "tieu_de": "Hai lần tăng lãi suất vẫn chưa đủ, Fed đứng trước nguy cơ lạm phát 'bám rễ' trong nền kinh tế lớn nhất thế giới",
-      "chu_de": "Fed",
-      "nguon": "CafeF Tài chính quốc tế",
+      "tieu_de": "Ông Lê Quang Vinh lần đầu tiên đăng ký mua cổ phiếu Vietcombank kể từ khi lên làm Tổng Giám đốc",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 12:33",
-      "link": "https://cafef.vn/hai-lan-tang-lai-suat-van-chua-du-fed-dung-truoc-nguy-co-lam-phat-bam-re-trong-nen-kinh-te-lon-nhat-the-gioi-188261220120212125.chn",
-      "diem": 42.8,
+      "thoi_gian": "2026-12-21 10:23",
+      "link": "https://cafef.vn/ong-le-quang-vinh-lan-dau-tien-dang-ky-mua-co-phieu-vietcombank-ke-tu-khi-len-lam-tong-giam-doc-188261221102318531.chn",
+      "diem": 46.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 09:17",
+      "link": "https://cafef.vn/lai-suat-lien-ngan-hang-giam-manh-them-nhieu-ngan-hang-ha-lai-suat-huy-dong-188261221091716596.chn",
+      "diem": 39.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Phó thủ tướng yêu cầu EVN phấn đấu giảm giá điện",
+      "chu_de": "Chính sách",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 11:33",
+      "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-evn-phan-dau-giam-gia-dien-5158360.html",
+      "diem": 35.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Dự báo NIM của các ngân hàng Vietcombank, VietinBank, BIDV, VPBank, HDBank, MB, Techcombank, Sacombank,... trong năm 2027",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 15:09",
+      "link": "https://cafef.vn/du-bao-nim-cua-cac-ngan-hang-vietcombank-vietinbank-bidv-vpbank-hdbank-mb-techcombank-sacombank-trong-nam-2027-188261220150930908.chn",
+      "diem": 34.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Nâng cao chất lượng tín dụng từ xử lý và phòng ngừa nợ xấu",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 09:15",
+      "link": "https://cafef.vn/nang-cao-chat-luong-tin-dung-tu-xu-ly-va-phong-ngua-no-xau-18826122108112298.chn",
+      "diem": 33.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Tài chính quốc tế, VnExpress Kinh doanh",
+      "so_nguon": 2,
+      "thoi_gian": "2026-12-21 10:47",
+      "link": "https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-kiem-soat-xuat-khau-chip-ai-5158298.html",
+      "diem": 32.4,
       "khan_cap": false
     },
     {
@@ -27,7 +77,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-2026121516218655.htm",
       "diem": 32.0,
       "khan_cap": false
@@ -37,9 +87,39 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/vietcap-muon-gdp-tang-10-nam-2027-viet-nam-can-tu-6-den-64-trieu-ty-dong-von-dau-tu-2026121511152766.htm",
       "diem": 32.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Vì sao giải ngân vốn đầu tư công ở Huế thấp hơn bình quân cả nước?",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 09:55",
+      "link": "https://cafef.vn/vi-sao-giai-ngan-von-dau-tu-cong-o-hue-thap-hon-binh-quan-ca-nuoc-18826122108565341.chn",
+      "diem": 31.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Năm 2027, EVN dự kiến đầu tư hơn 146.600 tỷ đồng để đảm bảo cung ứng điện",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 14:00",
+      "link": "https://cafef.vn/nam-2027-evn-du-kien-dau-tu-hon-146600-ty-dong-de-dam-bao-cung-ung-dien-188261221131502405.chn",
+      "diem": 31.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Lãi suất qua đêm giảm sâu về 1,5%, các ngân hàng vẫn phải trả lãi trên 8% để có vốn qua năm mới",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 10:58",
+      "link": "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn",
+      "diem": 30.6,
       "khan_cap": false
     },
     {
@@ -47,7 +127,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/data-talk-macro-insight-gia-dau-giam-mon-qua-cho-nen-kinh-te-2027-20261218165659878.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -57,7 +137,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/trum-bat-dong-san-o-tp-hcm-linh-an-chung-than-trong-vu-thu-6-2026121719474451.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -67,7 +147,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/phien-thao-luan-1-tai-vietnam-investment-forum-2027-tp-hcm-viet-nam-dang-o-dau-trong-chu-ky-kinh-te-va-nhung-gioi-han-tang-truong-202612167271466.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -77,9 +157,39 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/vu-shark-thuy-vien-kiem-sat-khang-dinh-bat-dong-san-khong-phai-la-vat-chung-cua-vu-an-2026121019503835.htm",
       "diem": 30.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Thông tin quan trọng về 186 triệu thùng dầu của Việt Nam",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 14:39",
+      "link": "https://cafef.vn/thong-tin-quan-trong-ve-186-trieu-thung-dau-cua-viet-nam-188261221143913657.chn",
+      "diem": 29.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Định giá cổ phiếu ngân hàng về vùng thấp, chuyên gia dự báo gì trong năm 2027?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 06:25",
+      "link": "https://cafef.vn/dinh-gia-co-phieu-ngan-hang-ve-vung-thap-chuyen-gia-du-bao-gi-trong-nam-2027-18826122023003306.chn",
+      "diem": 28.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Một ngân hàng sắp chi gần 3.200 tỷ đồng trả cổ tức tiền mặt, thanh toán ngay đầu năm 2027",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-20 22:54",
+      "link": "https://cafef.vn/mot-ngan-hang-sap-chi-gan-3200-ty-dong-tra-co-tuc-tien-mat-thanh-toan-ngay-dau-nam-2027-188261220225544096.chn",
+      "diem": 28.4,
       "khan_cap": false
     },
     {
@@ -87,149 +197,89 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/viet-nam-ky-hon-1-ty-usd-hop-dong-tai-trien-lam-quoc-phong-20261214193611150.htm",
       "diem": 28.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ngày 19/12, gửi dưới 500 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "tieu_de": "Xếp hạng giải ngân đầu tư công của địa phương, bộ ngành",
+      "chu_de": "Chính sách",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-21 05:00",
+      "link": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+      "diem": 27.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Giải Marathon Quốc tế TP.HCM Techcombank: Sức hút từ hệ sinh thái trải nghiệm",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-19 16:36",
-      "link": "https://cafef.vn/ngay-19-12-gui-duoi-500-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261219163811985.chn",
-      "diem": 27.8,
+      "thoi_gian": "2026-12-21 11:00",
+      "link": "https://cafef.vn/giai-marathon-quoc-te-tphcm-techcombank-suc-hut-tu-he-sinh-thai-trai-nghiem-188261221104852587.chn",
+      "diem": 26.6,
       "khan_cap": false
     },
     {
-      "tieu_de": "Quốc gia sở hữu 41 tỷ thùng dầu bị Fed đình chỉ giao dịch, 2/3 dự trữ ngoại hối bị Mỹ 'khóa chặt'",
-      "chu_de": "Fed",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-19 21:09",
-      "link": "https://cafef.vn/quoc-gia-so-huu-41-ty-thung-dau-bi-fed-dinh-chi-giao-dich-2-3-du-tru-ngoai-hoi-bi-my-khoa-chat-188261219201140007.chn",
-      "diem": 26.9,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Triệt phá đường dây nhập lậu vàng từ Lào về Việt Nam",
+      "tieu_de": "Dự báo lãi suất huy động niêm yết và lãi suất ngân hàng thực trả năm 2027",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 08:52",
-      "link": "https://cafef.vn/triet-pha-duong-day-nhap-lau-vang-tu-lao-ve-viet-nam-188261220085212754.chn",
-      "diem": 25.4,
+      "thoi_gian": "2026-12-20 19:58",
+      "link": "https://cafef.vn/du-bao-lai-suat-huy-dong-niem-yet-va-lai-suat-ngan-hang-thuc-tra-nam-2027-188261220175915016.chn",
+      "diem": 26.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Loạt cổ phiếu ngân hàng nhỏ tăng mạnh",
+      "tieu_de": "Thị trường trong nước tăng trưởng 14,3%, tiếp sức cho nền kinh tế",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
+      "nguon": "Vietstock Kinh tế",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 00:28",
-      "link": "https://cafef.vn/loat-co-phieu-ngan-hang-nho-tang-manh-188261219202910157.chn",
-      "diem": 24.4,
+      "thoi_gian": "2026-12-21 09:23",
+      "link": "http://vietstock.vn/2026/12/thi-truong-trong-nuoc-tang-truong-143-tiep-suc-cho-nen-kinh-te-761-1525716.htm",
+      "diem": 25.2,
       "khan_cap": false
     },
     {
-      "tieu_de": "Cú hích 150 triệu USD: Con át chủ bài 50.000 tấn vừa lộ diện có đủ xoay ván cờ Quảng Yên?",
+      "tieu_de": "Kinh tế tư nhân - từ 'núp bóng' thành trụ cột tăng trưởng",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Vĩ mô",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 08:55",
-      "link": "https://cafef.vn/cu-hich-150-trieu-usd-con-at-chu-bai-50000-tan-vua-lo-dien-co-du-xoay-van-co-quang-yen-188261220075127118.chn",
-      "diem": 23.4,
+      "thoi_gian": "2026-12-21 08:06",
+      "link": "https://vnexpress.net/kinh-te-tu-nhan-tu-nup-bong-thanh-tru-cot-tang-truong-5158210.html",
+      "diem": 24.2,
       "khan_cap": false
     },
     {
-      "tieu_de": "Gánh khoản nợ gấp 3,3 lần GDP, một quốc gia thay vị trí của Nhật Bản trở thành nền kinh tế có tỷ lệ nợ cao nhất thế giới",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:16",
-      "link": "https://cafef.vn/ganh-khoan-no-gap-33-lan-gdp-mot-quoc-gia-thay-vi-tri-cua-nhat-ban-tro-thanh-nen-kinh-te-co-ty-le-no-cao-nhat-the-gioi-18826122013123003.chn",
-      "diem": 17.5,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Lãi suất chứng chỉ tiền gửi tăng vọt",
+      "tieu_de": "Nên đầu tư bao nhiêu vào vàng để có lãi tốt nhất?",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-19 18:27",
-      "link": "https://cafef.vn/lai-suat-chung-chi-tien-gui-tang-vot-188261219174857395.chn",
+      "thoi_gian": "2026-12-21 00:05",
+      "link": "https://vnexpress.net/nen-dau-tu-bao-nhieu-vao-vang-de-co-lai-tot-nhat-5158155.html",
       "diem": 17.4,
       "khan_cap": false
     },
     {
-      "tieu_de": "Đứng trên đỉnh thế giới trong lĩnh vực gần 3.000 tỷ USD, Nhật Bản vẫn phải ‘vác sách’ sang Trung Quốc để học bí kíp của đối thủ",
+      "tieu_de": "Khoan thăm dò, tìm thấy 269 triệu tấn dầu cùng 131 tỷ m3 khí tự nhiên, trữ lượng siêu mỏ tăng hơn 14 lần chỉ trong 1 năm",
       "chu_de": "Thế giới",
       "nguon": "CafeF Tài chính quốc tế",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 13:25",
-      "link": "https://cafef.vn/dung-tren-dinh-the-gioi-trong-linh-vuc-gan-3000-ty-usd-nhat-ban-van-phai-vac-sach-sang-trung-quoc-de-hoc-bi-kip-cua-doi-thu-188261220102300176.chn",
-      "diem": 16.1,
+      "thoi_gian": "2026-12-21 08:33",
+      "link": "https://cafef.vn/khoan-tham-do-tim-thay-269-trieu-tan-dau-cung-131-ty-m3-khi-tu-nhien-tru-luong-sieu-mo-tang-hon-14-lan-chi-trong-1-nam-188261221001442306.chn",
+      "diem": 13.5,
       "khan_cap": false
     },
     {
-      "tieu_de": "Mỹ bị nêu tên trong phép tính 25,24 nghìn tỷ USD của Trung Quốc: Đằng sau là câu chuyện 'nợ' dài 64 năm",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 10:35",
-      "link": "https://cafef.vn/my-bi-neu-ten-trong-phep-tinh-2524-nghin-ty-usd-cua-trung-quoc-dang-sau-la-cau-chuyen-no-dai-64-nam-188261220091435981.chn",
-      "diem": 14.7,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Hoãn thời hạn trao thầu đoạn đường sắt 217 km trị giá hàng tỷ và mua 52 đoàn tàu sang năm 2027, cả Pháp và Trung Quốc đều quan tâm",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 12:00",
-      "link": "https://cafef.vn/hoan-thoi-han-trao-thau-doan-duong-sat-217-km-tri-gia-hang-ty-va-mua-52-doan-tau-sang-nam-2027-ca-phap-va-trung-quoc-deu-quan-tam-188261220101804935.chn",
-      "diem": 14.3,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Kết quả lấy ý kiến về đề án Khu kinh tế đặc biệt Long Thành",
-      "chu_de": "Chính sách",
+      "tieu_de": "Việt Nam sở hữu một công trình vượt biển có trụ cao bằng tòa nhà 48 tầng, rút ngắn thời gian di chuyển còn 9 phút",
+      "chu_de": "Kinh tế VN",
       "nguon": "CafeF Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-19 14:45",
-      "link": "https://cafef.vn/ket-qua-lay-y-kien-ve-de-an-khu-kinh-te-dac-biet-long-thanh-188261219132626381.chn",
-      "diem": 14.2,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Mua 27 toa tàu Trung Quốc trị giá hơn 2.000 tỷ đồng cho tuyến đường sắt 18,3km, nối sân bay quốc tế với SVĐ quốc gia, dự kiến hoạt động ngay năm 2027",
-      "chu_de": "Địa chính trị",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 13:50",
-      "link": "https://cafef.vn/mua-27-toa-tau-trung-quoc-tri-gia-hon-2000-ty-dong-cho-tuyen-duong-sat-183km-noi-san-bay-quoc-te-voi-svd-quoc-gia-du-kien-hoat-dong-ngay-nam-2027-188261220124140617.chn",
-      "diem": 13.8,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Quốc gia ASEAN muốn biến 3 vùng đất thành những Thâm Quyến mới cùng với Trung Quốc: Tiền lấy từ đâu?",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 10:45",
-      "link": "https://cafef.vn/quoc-gia-asean-muon-bien-3-vung-dat-thanh-nhung-tham-quyen-moi-cung-voi-trung-quoc-tien-lay-tu-dau-188261220091734879.chn",
-      "diem": 13.8,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Những món quà ông Trump tặng các lãnh đạo tại G20",
-      "chu_de": "Địa chính trị",
-      "nguon": "VnExpress Thế giới",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 10:15",
-      "link": "https://vnexpress.net/nhung-mon-qua-ong-trump-tang-cac-lanh-dao-tai-g20-5157849.html",
-      "diem": 13.3,
+      "thoi_gian": "2026-12-21 15:00",
+      "link": "https://cafef.vn/viet-nam-so-huu-mot-cong-trinh-vuot-bien-co-tru-cao-bang-toa-nha-48-tang-rut-ngan-thoi-gian-di-chuyen-con-9-phut-188261221135406172.chn",
+      "diem": 13.0,
       "khan_cap": false
     },
     {
@@ -237,7 +287,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/ve-may-bay-tet-cao-nhat-35-trieu-thap-nhat-49000-dong-2026122074956837.htm",
       "diem": 13.0,
       "khan_cap": false
@@ -247,58 +297,8 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
+      "thoi_gian": "2026-12-21 15:07",
       "link": "https://vietnambiz.vn/tp-hcm-de-xuat-chi-hon-3800-ty-dong-ho-tro-nguoi-thue-nha-chu-tro-20261219185337435.htm",
-      "diem": 13.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Nhà máy thu hẹp sản xuất, bỏ đơn hàng vì thiếu lao động",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
-      "link": "https://vietnambiz.vn/nha-may-thu-hep-san-xuat-bo-don-hang-vi-thieu-lao-dong-2026121974255575.htm",
-      "diem": 13.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
-      "link": "https://vietnambiz.vn/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-102027-2026121819344315.htm",
-      "diem": 13.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Việt Nam cần hơn 100.000 lao động cho các dự án đường sắt",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
-      "link": "https://vietnambiz.vn/viet-nam-can-hon-100000-lao-dong-cho-cac-du-an-duong-sat-20261218152656519.htm",
-      "diem": 13.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Diễn đàn Đầu tư Việt Nam 2027 - TP HCM: Ưu đãi đến 30% giá vé khi đăng ký theo nhóm",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
-      "link": "https://vietnambiz.vn/dien-dan-dau-tu-viet-nam-2027-tp-hcm-uu-dai-den-30-gia-ve-khi-dang-ky-theo-nhom-202612161073451.htm",
-      "diem": 13.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Năng suất lao động người Việt tăng gấp đôi nhưng thu nhập không theo kịp",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-20 14:24",
-      "link": "https://vietnambiz.vn/nang-suat-lao-dong-nguoi-viet-tang-gap-doi-nhung-thu-nhap-khong-theo-kip-20261216193215426.htm",
       "diem": 13.0,
       "khan_cap": false
     }
