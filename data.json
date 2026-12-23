@@ -1,45 +1,35 @@
 {
-  "cap_nhat_luc": "2026-12-22 15:14:15",
+  "cap_nhat_luc": "2026-12-23 15:03:08",
   "so_tin": 30,
   "tin": [
     {
-      "tieu_de": "Virus MERS-CoV có tỷ lệ tử vong lên tới 37%, liệu có gây nên đại dịch như COVID-19?",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 13:54",
-      "link": "https://cafef.vn/virus-mers-cov-co-ty-le-tu-vong-len-toi-37-lieu-co-gay-nen-dai-dich-nhu-covid-19-188261222135226043.chn",
-      "diem": 62.4,
-      "khan_cap": true
-    },
-    {
-      "tieu_de": "Một đại gia xăng dầu trên sàn chứng khoán bị ngân hàng siết nợ: Vay hàng nghìn tỷ tại Agribank và BIDV, có hàng chục cửa hàng và hơn 500 đại lý, từng đạt doanh thu vạn tỷ/năm",
-      "chu_de": "Kinh tế VN",
+      "tieu_de": "Sáng 23/12, NHNN họp báo thông tin về điều hành lãi suất, tỷ giá, tăng trưởng tín dụng,...",
+      "chu_de": "Chính sách",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 11:02",
-      "link": "https://cafef.vn/mot-dai-gia-xang-dau-tren-san-chung-khoan-bi-ngan-hang-siet-no-vay-hang-nghin-ty-tai-agribank-va-bidv-co-hang-chuc-cua-hang-va-hon-500-dai-ly-tung-dat-doanh-thu-van-ty-nam-188261222110525749.chn",
-      "diem": 44.4,
+      "thoi_gian": "2026-12-23 10:19",
+      "link": "https://cafef.vn/sang-23-12-nhnn-hop-bao-thong-tin-ve-dieu-hanh-lai-suat-ty-gia-tang-truong-tin-dung-18826122310192903.chn",
+      "diem": 52.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Lãi suất năm 2027 có còn dư địa để giảm?",
-      "chu_de": "Kinh tế VN",
+      "tieu_de": "Lãnh đạo NHNN: Tín dụng/GDP dự kiến lên 155%, vừa giữ an toàn vừa thúc tăng trưởng là thách thức rất lớn",
+      "chu_de": "Chính sách",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 14:57",
-      "link": "https://cafef.vn/lai-suat-nam-2027-co-con-du-dia-de-giam-188261222144419545.chn",
-      "diem": 33.8,
+      "thoi_gian": "2026-12-23 13:04",
+      "link": "https://cafef.vn/lanh-dao-nhnn-tin-dung-gdp-du-kien-len-155-vua-giu-an-toan-vua-thuc-tang-truong-la-thach-thuc-rat-lon-188261223130413875.chn",
+      "diem": 48.4,
       "khan_cap": false
     },
     {
-      "tieu_de": "Điều ít ai ngờ tới: Giá cổ phiếu Kienlongbank vượt BIDV, Techcombank, ACB, VPBank, đắt gần gấp rưỡi MB và gấp đôi SHB",
+      "tieu_de": "Đẳng cấp của Vietcombank: Dự kiến dành hơn 20.500 tỷ đồng chia cổ tức bằng cổ phiếu, vốn điều lệ sẽ tăng lên hơn 107 nghìn tỷ, cao nhất toàn hệ thống",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-21 15:23",
-      "link": "https://cafef.vn/dieu-it-ai-ngo-toi-gia-co-phieu-kienlongbank-vuot-bidv-techcombank-acb-vpbank-dat-gan-gap-ruoi-mb-va-gap-doi-shb-188261221152646623.chn",
-      "diem": 32.2,
+      "thoi_gian": "2026-12-22 21:15",
+      "link": "https://cafef.vn/dang-cap-cua-vietcombank-du-kien-danh-hon-20500-ty-dong-chia-co-tuc-bang-co-phieu-von-dieu-le-se-tang-len-hon-107-nghin-ty-cao-nhat-toan-he-thong-188261222205332703.chn",
+      "diem": 41.2,
       "khan_cap": false
     },
     {
@@ -47,7 +37,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-2026121516218655.htm",
       "diem": 32.0,
       "khan_cap": false
@@ -57,19 +47,29 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/vietcap-muon-gdp-tang-10-nam-2027-viet-nam-can-tu-6-den-64-trieu-ty-dong-von-dau-tu-2026121511152766.htm",
       "diem": 32.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Tham gia DPPA: Doanh nghiệp cần tính gì ngoài giá điện?",
+      "tieu_de": "Chủ động điều tiết thanh khoản ngân hàng, bảo đảm dòng vốn tín dụng",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Vĩ mô",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 13:59",
-      "link": "https://cafef.vn/tham-gia-dppa-doanh-nghiep-can-tinh-gi-ngoai-gia-dien-188261222135953006.chn",
-      "diem": 31.0,
+      "thoi_gian": "2026-12-23 07:19",
+      "link": "https://cafef.vn/chu-dong-dieu-tiet-thanh-khoan-ngan-hang-bao-dam-dong-von-tin-dung-188261223071319681.chn",
+      "diem": 31.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "CEO một ngân hàng sắp chi hơn 12 tỷ đồng mua cổ phiếu",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 07:47",
+      "link": "https://cafef.vn/ceo-mot-ngan-hang-sap-chi-hon-12-ty-dong-mua-co-phieu-188261223074729475.chn",
+      "diem": 30.0,
       "khan_cap": false
     },
     {
@@ -77,7 +77,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/kinh-te-2026-du-bao-2027-dau-an-tang-truong-va-nen-tang-cho-da-phat-trien-moi-2026122015353632.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -87,7 +87,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/data-talk-macro-insight-gia-dau-giam-mon-qua-cho-nen-kinh-te-2027-20261218165659878.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -97,7 +97,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/trum-bat-dong-san-o-tp-hcm-linh-an-chung-than-trong-vu-thu-6-2026121719474451.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -107,9 +107,109 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/phien-thao-luan-1-tai-vietnam-investment-forum-2027-tp-hcm-viet-nam-dang-o-dau-trong-chu-ky-kinh-te-va-nhung-gioi-han-tang-truong-202612167271466.htm",
       "diem": 30.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Trưởng đoàn thanh tra tiết lộ việc 'truy vết' hàng chục nghìn tỷ của doanh nghiệp xăng dầu",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 14:32",
+      "link": "https://cafef.vn/truong-doan-thanh-tra-tiet-lo-viec-truy-vet-hang-chuc-nghin-ty-cua-doanh-nghiep-xang-dau-188261223142048998.chn",
+      "diem": 29.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Vì sao mua bán vàng từ 5 triệu đồng không được dùng tiền mặt?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 14:16",
+      "link": "https://cafef.vn/vi-sao-mua-ban-vang-tu-5-trieu-dong-khong-duoc-dung-tien-mat-188261223133543518.chn",
+      "diem": 29.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "SACOMBANK tuổi 35: Vững vàng nội lực, bứt phá vươn xa, phát triển cùng đất nước",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 09:31",
+      "link": "https://cafef.vn/sacombank-tuoi-35-vung-vang-noi-luc-but-pha-vuon-xa-phat-trien-cung-dat-nuoc-188261223091242263.chn",
+      "diem": 29.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 14:10",
+      "link": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+      "diem": 29.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Khách hàng ACB liên tiếp trúng iPhone 18 Pro Max, hơn nửa tỷ đồng tiền thưởng đã có chủ",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 13:48",
+      "link": "https://cafef.vn/khach-hang-acb-lien-tiep-trung-iphone-18-pro-max-hon-nua-ty-dong-tien-thuong-da-co-chu-188261223134832242.chn",
+      "diem": 29.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Tăng trưởng huy động toàn hệ thống ngân hàng cao hiếm thấy",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 13:17",
+      "link": "https://cafef.vn/tang-truong-huy-dong-toan-he-thong-ngan-hang-cao-hiem-thay-188261223131715397.chn",
+      "diem": 28.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "TOÀN VĂN LUẬT ĐẤT ĐAI số 47/2026/QH16",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 11:04",
+      "link": "https://cafef.vn/toan-van-luat-dat-dai-so-47-2026-qh16-188261223110418852.chn",
+      "diem": 28.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 06:05",
+      "link": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
+      "diem": 28.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Ngân hàng rao bán loạt nợ xấu khủng",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 10:40",
+      "link": "https://cafef.vn/ngan-hang-rao-ban-loat-no-xau-khung-188261223104153305.chn",
+      "diem": 28.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Sáng 23/12: Tỷ giá trung tâm và giá USD tại các ngân hàng đều giảm",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 10:26",
+      "link": "https://cafef.vn/sang-23-12-ty-gia-trung-tam-va-gia-usd-tai-cac-ngan-hang-deu-giam-188261223102612973.chn",
+      "diem": 28.2,
       "khan_cap": false
     },
     {
@@ -117,189 +217,89 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 15:14",
+      "thoi_gian": "2026-12-23 15:03",
       "link": "https://vietnambiz.vn/viet-nam-ky-hon-1-ty-usd-hop-dong-tai-trien-lam-quoc-phong-20261214193611150.htm",
       "diem": 28.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Ngày 21/12, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "tieu_de": "Ngày 22/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-21 17:02",
-      "link": "https://cafef.vn/ngay-21-12-gui-duoi-100-trieu-dong-ky-han-1-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261221170435451.chn",
-      "diem": 27.4,
+      "thoi_gian": "2026-12-22 16:59",
+      "link": "https://cafef.vn/ngay-22-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261222170043498.chn",
+      "diem": 27.6,
       "khan_cap": false
     },
     {
-      "tieu_de": "Vì sao ngân hàng rốt ráo phát hành trái phiếu?",
+      "tieu_de": "Từ nền kinh tế nghèo đến quy mô hàng trăm tỷ USD",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Vĩ mô",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 14:33",
+      "link": "https://cafef.vn/tu-nen-kinh-te-ngheo-den-quy-mo-hang-tram-ty-usd-188261223133405372.chn",
+      "diem": 27.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "30 năm từ mở rộng đến hỗ trợ chuỗi cung ứng của Masan",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 09:00",
+      "link": "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+      "diem": 25.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "So găng VPBank, Techcombank và MB: Ngân hàng nào đứng đầu nhiều chỉ tiêu nhất?",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 07:52",
-      "link": "https://cafef.vn/vi-sao-ngan-hang-rot-rao-phat-hanh-trai-phieu-188261222075237226.chn",
-      "diem": 25.8,
+      "thoi_gian": "2026-12-23 01:30",
+      "link": "https://cafef.vn/so-gang-vpbank-techcombank-va-mb-ngan-hang-nao-dung-dau-nhieu-chi-tieu-nhat-188261222223119029.chn",
+      "diem": 22.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Loạt cổ phiếu ngân hàng vẫn tăng 20 - 90% từ đầu năm",
+      "tieu_de": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần, tăng cường nội lực tài chính",
       "chu_de": "Kinh tế VN",
       "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 00:00",
-      "link": "https://cafef.vn/loat-co-phieu-ngan-hang-van-tang-20-90-tu-dau-nam-188261221230005704.chn",
-      "diem": 23.4,
+      "thoi_gian": "2026-12-22 18:23",
+      "link": "https://cafef.vn/hdbank-thuc-day-chuyen-doi-165-trieu-usd-trai-phieu-thanh-von-co-phan-tang-cuong-noi-luc-tai-chinh-188261222182332082.chn",
+      "diem": 20.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Thủ tướng: Lấy đời sống người dân làm thước đo chất lượng tăng trưởng",
+      "tieu_de": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VnExpress Kinh doanh",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-22 15:43",
+      "link": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
+      "diem": 18.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "GDP Campuchia bất ngờ tăng 15%",
+      "chu_de": "Thế giới",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-23 13:00",
+      "link": "https://cafef.vn/gdp-campuchia-bat-ngo-tang-15-188261223112211646.chn",
+      "diem": 16.6,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Tân Hiệp Phát đầu tư công nghệ, nâng chuẩn chất lượng đồ uống",
       "chu_de": "Chính sách",
-      "nguon": "CafeF Vĩ mô",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-22 07:17",
-      "link": "https://cafef.vn/thu-tuong-lay-doi-song-nguoi-dan-lam-thuoc-do-chat-luong-tang-truong-188261222071739415.chn",
-      "diem": 23.4,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "WB phê duyệt hai khoản vay mới hỗ trợ Việt Nam thúc đẩy tăng trưởng bền vững",
-      "chu_de": "Chính sách",
-      "nguon": "CafeF Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 22:38",
-      "link": "https://cafef.vn/wb-phe-duyet-hai-khoan-vay-moi-ho-tro-viet-nam-thuc-day-tang-truong-ben-vung-188261221223841235.chn",
-      "diem": 22.2,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Cục Quản lý đất đai thông tin loạt chính sách mới của Luật Đất đai 2026",
-      "chu_de": "Chính sách",
-      "nguon": "CafeF Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 23:34",
-      "link": "https://cafef.vn/cuc-quan-ly-dat-dai-thong-tin-loat-chinh-sach-moi-cua-luat-dat-dai-2026-188261221223441362.chn",
-      "diem": 19.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Nhu cầu nội địa yếu, vì sao Trung Quốc chưa giảm lãi suất?",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 12:00",
-      "link": "https://cafef.vn/nhu-cau-noi-dia-yeu-vi-sao-trung-quoc-chua-giam-lai-suat-188261222100409793.chn",
-      "diem": 18.4,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "'Đất nước may mắn' gặp vận rủi: Lãi suất cao nhất gần 20 năm, bất động sản mất 321 tỷ USD, đứng trước nguy cơ suy thoái",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 07:08",
-      "link": "https://cafef.vn/dat-nuoc-may-man-gap-van-rui-lai-suat-cao-nhat-gan-20-nam-bat-dong-san-mat-321-ty-usd-dung-truoc-nguy-co-suy-thoai-188261222000845235.chn",
-      "diem": 18.3,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Trẻ em Mỹ đồng loạt nhận hai cổ phiếu SpaceX qua Tài khoản Trump",
-      "chu_de": "Địa chính trị",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 11:00",
-      "link": "https://cafef.vn/tre-em-my-dong-loat-nhan-hai-co-phieu-spacex-qua-tai-khoan-trump-188261222090017401.chn",
-      "diem": 18.2,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Chứng khoán Mỹ tăng phiên thứ tư liên tiếp",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 08:09",
-      "link": "https://cafef.vn/chung-khoan-my-tang-phien-thu-tu-lien-tiep-188261222064501764.chn",
-      "diem": 16.5,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "VietinBank - Điểm tựa bình dị ở nơi còn nhiều gian khó",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 22:30",
-      "link": "https://cafef.vn/vietinbank-diem-tua-binh-di-o-noi-con-nhieu-gian-kho-188261221223012852.chn",
-      "diem": 16.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Thành lập 1 DN vốn hóa vượt 2.000 tỷ USD, 7 cựu sinh viên Standford, Harvard, MIT thành tỷ phú",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 09:18",
-      "link": "https://cafef.vn/thanh-lap-1-dn-von-hoa-vuot-2000-ty-usd-7-cuu-sinh-vien-standford-harvard-mit-thanh-ty-phu-188261222091942903.chn",
-      "diem": 16.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Chỉ đạo mới của Thủ tướng liên quan đến các đề án về tiền lương, việc làm",
-      "chu_de": "Chính sách",
-      "nguon": "CafeF Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 16:55",
-      "link": "https://cafef.vn/chi-dao-moi-cua-thu-tuong-lien-quan-den-cac-de-an-ve-tien-luong-viec-lam-188261221165558945.chn",
-      "diem": 15.4,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Sắp hợp long cầu đường bộ vượt sông Hồng 1.500 tỷ đồng biên giới Việt Nam – Trung Quốc",
-      "chu_de": "Thế giới",
-      "nguon": "CafeF Vĩ mô",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 14:35",
-      "link": "https://cafef.vn/sap-hop-long-cau-duong-bo-vuot-song-hong-1500-ty-dong-bien-gioi-viet-nam-trung-quoc-188261222133646593.chn",
-      "diem": 15.1,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Giá dầu Brent dao động trên mốc 90 USD",
-      "chu_de": "Thế giới",
-      "nguon": "Vietstock Thế giới",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 08:53",
-      "link": "http://vietstock.vn/2026/12/gia-dau-brent-dao-dong-tren-moc-90-usd-34-1526126.htm",
-      "diem": 14.7,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "EU dự kiến phát hành tới 110 tỷ euro trái phiếu trong nửa đầu năm 2027",
-      "chu_de": "Thế giới",
-      "nguon": "Vietstock Thế giới",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 08:52",
-      "link": "http://vietstock.vn/2026/12/eu-du-kien-phat-hanh-toi-110-ty-euro-trai-phieu-trong-nua-dau-nam-2027-772-1526143.htm",
-      "diem": 14.7,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Nước soán ngôi Nga thành nhà cung cấp dầu lớn nhất cho Trung Quốc",
-      "chu_de": "Địa chính trị",
-      "nguon": "CafeF Tài chính quốc tế",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-22 11:42",
-      "link": "https://cafef.vn/nuoc-soan-ngoi-nga-thanh-nha-cung-cap-dau-lon-nhat-cho-trung-quoc-188261222104736824.chn",
-      "diem": 14.5,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Giải pháp tối ưu phí chuyển tiền và tỷ giá cho doanh nghiệp xuất nhập khẩu",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-21 15:30",
-      "link": "https://cafef.vn/giai-phap-toi-uu-phi-chuyen-tien-va-ty-gia-cho-doanh-nghiep-xuat-nhap-khau-18826122115013881.chn",
-      "diem": 14.2,
+      "thoi_gian": "2026-12-22 20:30",
+      "link": "https://vnexpress.net/tan-hiep-phat-dau-tu-cong-nghe-nang-chuan-chat-luong-do-uong-5159032.html",
+      "diem": 16.6,
       "khan_cap": false
     }
   ]
