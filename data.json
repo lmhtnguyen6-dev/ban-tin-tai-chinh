@@ -1,55 +1,25 @@
 {
-  "cap_nhat_luc": "2026-12-27 14:58:47",
+  "cap_nhat_luc": "2026-12-28 16:03:15",
   "so_tin": 30,
   "tin": [
     {
-      "tieu_de": "Lãi suất ngân hàng 27/12 tại Agribank, Vietcombank, BIDV, VietinBank, MB, VPBank,Techcombank, Sacombank, HDBank,...",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-27 11:40",
-      "link": "https://cafef.vn/lai-suat-ngan-hang-27-12-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbanktechcombank-sacombank-hdbank-188261227114258874.chn",
-      "diem": 59.2,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Lãi suất tiết kiệm ngày 27/12 tại VIB, ACB, BIDV, Vietinbank, Vietcombank, TPBank,...: Gửi 100 triệu trong 3 tháng lãi bao nhiêu?",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-27 12:56",
-      "link": "https://cafef.vn/lai-suat-tiet-kiem-ngay-27-12-tai-vib-acb-bidv-vietinbank-vietcombank-tpbank-gui-100-trieu-trong-3-thang-lai-bao-nhieu-188261227121840224.chn",
-      "diem": 52.2,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Dự báo lợi nhuận quý 4/2026 của 13 ngân hàng: Vietcombank, VietinBank, BIDV, VPBank, Techcombank...",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-27 09:56",
-      "link": "https://cafef.vn/du-bao-loi-nhuan-quy-4-2026-cua-13-ngan-hang-vietcombank-vietinbank-bidv-vpbank-techcombank-188261227012137651.chn",
-      "diem": 49.8,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Quỹ ETF Đài Loan giảm nắm giữ gần 15,6 triệu cổ phiếu MB và Techcombank, tăng đầu tư vào 8 ngân hàng khác",
-      "chu_de": "Kinh tế VN",
+      "tieu_de": "NHNN quay đầu bơm ròng hơn 36.500 tỷ trong tuần qua, lãi suất liên ngân hàng 1 tháng tiến gần 9%",
+      "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
-      "link": "https://vietnambiz.vn/quy-etf-dai-loan-giam-nam-giu-gan-156-trieu-co-phieu-mb-va-techcombank-tang-dau-tu-vao-8-ngan-hang-khac-20261221231538115.htm",
-      "diem": 46.0,
+      "thoi_gian": "2026-12-28 16:03",
+      "link": "https://vietnambiz.vn/nhnn-quay-dau-bom-rong-hon-36500-ty-trong-tuan-qua-lai-suat-lien-ngan-hang-1-thang-tien-gan-9-2026122865052231.htm",
+      "diem": 52.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Lãi suất ngân hàng 26/12 tại MB, VPBank,Techcombank, Sacombank, HDBank, Agribank, Vietcombank, BIDV, VietinBank,...",
+      "tieu_de": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-26 18:41",
-      "link": "https://cafef.vn/lai-suat-ngan-hang-26-12-tai-mb-vpbanktechcombank-sacombank-hdbank-agribank-vietcombank-bidv-vietinbank-188261226184356887.chn",
-      "diem": 45.0,
+      "thoi_gian": "2026-12-28 14:38",
+      "link": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
+      "diem": 44.8,
       "khan_cap": false
     },
     {
@@ -57,7 +27,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/abbank-du-kien-dua-gan-18-ty-co-phieu-len-hose-trong-nam-2027-20261225145725845.htm",
       "diem": 44.0,
       "khan_cap": false
@@ -67,29 +37,29 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/pho-thong-doc-nhnn-tang-truong-tin-dung-da-vuot-15-2026122310262250.htm",
       "diem": 44.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Hai lãnh đạo MSB đồng loạt đăng ký bán cổ phiếu",
+      "tieu_de": "Hơn một phần tư cổ phiếu Bảng chính HoSE dưới mệnh giá",
       "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
-      "link": "https://vietnambiz.vn/hai-lanh-dao-msb-dong-loat-dang-ky-ban-co-phieu-20261222151135912.htm",
+      "thoi_gian": "2026-12-28 13:38",
+      "link": "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
       "diem": 42.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "Tuần tới, ngân hàng cuối cùng trả cổ tức tiền mặt trong năm 2026 sẽ chốt quyền, gần 3.200 tỷ đồng sắp về tay cổ đông",
-      "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:14",
-      "link": "https://cafef.vn/tuan-toi-ngan-hang-cuoi-cung-tra-co-tuc-tien-mat-trong-nam-2026-se-chot-quyen-gan-3200-ty-dong-sap-ve-tay-co-dong-188261227141522662.chn",
-      "diem": 41.4,
+      "tieu_de": "NHNN ban hành sửa đổi 12 thông tư về hoạt động ngân hàng",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Tài chính, VietnamBiz Tài chính",
+      "so_nguon": 2,
+      "thoi_gian": "2026-12-28 16:03",
+      "link": "https://vietnambiz.vn/nhnn-ban-hanh-sua-doi-12-thong-tu-ve-hoat-dong-ngan-hang-20261227223918144.htm",
+      "diem": 40.0,
       "khan_cap": false
     },
     {
@@ -97,29 +67,39 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/von-khong-phai-yeu-to-ma-fdi-quan-tam-khi-vao-viet-nam-nhung-lai-suat-cao-cung-khien-ho-quan-ngai-202612241830719.htm",
       "diem": 40.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
-      "chu_de": "Kinh tế VN",
+      "tieu_de": "Ông Trump lại giục Fed giảm lãi suất",
+      "chu_de": "Fed",
       "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 00:05",
-      "link": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html",
-      "diem": 37.6,
+      "thoi_gian": "2026-12-28 13:02",
+      "link": "https://vnexpress.net/ong-trump-lai-giuc-fed-giam-lai-suat-5160923.html",
+      "diem": 38.6,
       "khan_cap": false
     },
     {
-      "tieu_de": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
+      "tieu_de": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
       "chu_de": "Kinh tế VN",
       "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 06:00",
-      "link": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
-      "diem": 36.6,
+      "thoi_gian": "2026-12-28 08:00",
+      "link": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html",
+      "diem": 37.2,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành, VPBank cũng dưới 1",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-28 11:47",
+      "link": "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-vpbank-cung-duoi-1-188261228114926626.chn",
+      "diem": 36.4,
       "khan_cap": false
     },
     {
@@ -127,7 +107,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/ngan-hang-nha-nuoc-tiep-tuc-chao-hoan-doi-1-ty-usd-rut-ngan-ky-han-tu-6-thang-xuong-7-ngay-2026122515528390.htm",
       "diem": 36.0,
       "khan_cap": false
@@ -137,7 +117,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/hon-45-trieu-ty-dong-bds-the-chap-tai-cac-nha-bang-co-hoi-chung-khoan-hoa-va-bai-hoc-tu-khung-hoang-2008-20261223104743602.htm",
       "diem": 36.0,
       "khan_cap": false
@@ -147,28 +127,8 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/cuoc-dua-phat-hanh-chung-quyen-giua-da-giam-cua-co-phieu-ngan-hang-2026122114399990.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Một cổ phiếu ngân hàng tăng hơn 150% trong chưa đầy một tháng",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
-      "link": "https://vietnambiz.vn/mot-co-phieu-ngan-hang-tang-hon-150-trong-chua-day-mot-thang-20261222161524487.htm",
-      "diem": 36.0,
-      "khan_cap": false
-    },
-    {
-      "tieu_de": "Một cổ phiếu ngân hàng tăng gần 50% sau 5 phiên, lên đỉnh hơn bốn năm",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Tài chính",
-      "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
-      "link": "https://vietnambiz.vn/mot-co-phieu-ngan-hang-tang-gan-50-sau-5-phien-len-dinh-hon-bon-nam-20261222145425526.htm",
       "diem": 36.0,
       "khan_cap": false
     },
@@ -177,9 +137,19 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-2026122619550862.htm",
       "diem": 36.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Nhiều ngân hàng được dự báo lợi nhuận giảm trong quý IV",
+      "chu_de": "Kinh tế VN",
+      "nguon": "VietnamBiz Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-28 16:03",
+      "link": "https://vietnambiz.vn/nhieu-ngan-hang-duoc-du-bao-loi-nhuan-giam-trong-quy-iv-20261227235133959.htm",
+      "diem": 34.0,
       "khan_cap": false
     },
     {
@@ -187,7 +157,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/nhnn-gan-28-trieu-ty-dong-da-trung-thau-qua-kenh-thi-truong-mo-20261223101812321.htm",
       "diem": 34.0,
       "khan_cap": false
@@ -197,9 +167,29 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/ceo-jp-morgan-viet-nam-lai-suat-rat-kho-giam-trong-nam-2027-2026122313131341.htm",
       "diem": 34.0,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "So sánh ACB, SHB, HDBank và Sacombank: Ai đang dẫn đầu sau 9 tháng năm 2026?",
+      "chu_de": "Kinh tế VN",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-28 10:34",
+      "link": "https://cafef.vn/so-sanh-acb-shb-hdbank-va-sacombank-ai-dang-dan-dau-sau-9-thang-nam-2026-188261228103450525.chn",
+      "diem": 33.4,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Chủ tịch FED: Nỗi đau \"nhân đôi\" của tổng thống Trump?",
+      "chu_de": "Fed",
+      "nguon": "CafeF Tài chính quốc tế",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-28 13:54",
+      "link": "https://cafef.vn/chu-tich-fed-noi-dau-nhan-doi-cua-tong-thong-trump-188261228134753911.chn",
+      "diem": 32.5,
       "khan_cap": false
     },
     {
@@ -207,29 +197,29 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/viet-nam-huong-toi-kim-ngach-xuat-nhap-khau-1450-ty-usd-nam-2027-2026122464746555.htm",
       "diem": 32.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "So găng Vietcombank, VietinBank và BIDV: Ba ngân hàng thương mại lớn nhất hệ thống đang hơn kém nhau ra sao?",
+      "tieu_de": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Tài chính",
+      "nguon": "VnExpress Kinh doanh",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 07:00",
-      "link": "https://cafef.vn/so-gang-vietcombank-vietinbank-va-bidv-ba-ngan-hang-thuong-mai-lon-nhat-he-thong-dang-hon-kem-nhau-ra-sao-18826122622392426.chn",
-      "diem": 31.4,
+      "thoi_gian": "2026-12-28 09:11",
+      "link": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
+      "diem": 30.2,
       "khan_cap": false
     },
     {
-      "tieu_de": "Hải Phòng thu hút gần 4,46 tỷ USD vốn FDI năm 2026",
+      "tieu_de": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Vĩ mô",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 11:00",
-      "link": "https://cafef.vn/hai-phong-thu-hut-gan-446-ty-usd-von-fdi-nam-2026-188261227072330687.chn",
-      "diem": 30.6,
+      "thoi_gian": "2026-12-28 08:56",
+      "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tang-32-tuan-qua-188261228085634592.chn",
+      "diem": 30.0,
       "khan_cap": false
     },
     {
@@ -237,7 +227,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/176000-ty-dong-da-giai-ngan-cho-18-du-an-lon-20261223194850202.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -247,7 +237,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-20261223195131405.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -257,7 +247,7 @@
       "chu_de": "Chính sách",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/hau-het-tai-san-giam-gia-nha-dau-tu-can-lam-gi-de-bao-ve-dong-tien-va-tim-co-hoi-giai-ngan-20261223175223309.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -267,7 +257,7 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/kinh-te-2026-du-bao-2027-dau-an-tang-truong-va-nen-tang-cho-da-phat-trien-moi-2026122015353632.htm",
       "diem": 30.0,
       "khan_cap": false
@@ -277,29 +267,39 @@
       "chu_de": "Kinh tế VN",
       "nguon": "VietnamBiz Vĩ mô",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
+      "thoi_gian": "2026-12-28 16:03",
       "link": "https://vietnambiz.vn/data-talk-macro-insight-gia-dau-giam-mon-qua-cho-nen-kinh-te-2027-20261218165659878.htm",
       "diem": 30.0,
       "khan_cap": false
     },
     {
-      "tieu_de": "'Trùm bất động sản' ở TP HCM lĩnh án chung thân trong vụ thứ 6",
-      "chu_de": "Kinh tế VN",
-      "nguon": "VietnamBiz Vĩ mô",
+      "tieu_de": "Tổng thống Trump: FED là kẻ thù nguy hiểm nhất của nước Mỹ",
+      "chu_de": "Fed",
+      "nguon": "CafeF Tài chính quốc tế",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 14:58",
-      "link": "https://vietnambiz.vn/trum-bat-dong-san-o-tp-hcm-linh-an-chung-than-trong-vu-thu-6-2026121719474451.htm",
-      "diem": 30.0,
+      "thoi_gian": "2026-12-28 09:59",
+      "link": "https://cafef.vn/tong-thong-trump-fed-la-ke-thu-nguy-hiem-nhat-cua-nuoc-my-188261228095910223.chn",
+      "diem": 29.8,
       "khan_cap": false
     },
     {
-      "tieu_de": "Hơn 22 tỷ USD vốn FDI 'rót' vào TPHCM, vượt mọi kịch bản",
+      "tieu_de": "Diễn biến mới sau khi một khách hàng gửi 60 tỷ đồng vào Vietcombank để ngân hàng phong tỏa toàn bộ số tiền",
       "chu_de": "Kinh tế VN",
-      "nguon": "CafeF Vĩ mô",
+      "nguon": "CafeF Tài chính",
       "so_nguon": 1,
-      "thoi_gian": "2026-12-27 09:30",
-      "link": "https://cafef.vn/hon-22-ty-usd-von-fdi-rot-vao-tphcm-vuot-moi-kich-ban-188261227071111121.chn",
-      "diem": 29.4,
+      "thoi_gian": "2026-12-28 12:08",
+      "link": "https://cafef.vn/dien-bien-moi-sau-khi-mot-khach-hang-gui-60-ty-dong-vao-vietcombank-de-ngan-hang-phong-toa-toan-bo-so-tien-188261228120900565.chn",
+      "diem": 26.8,
+      "khan_cap": false
+    },
+    {
+      "tieu_de": "Nhìn lại một năm điều hành chính sách tiền tệ: Giữ vững ổn định, tạo đà tăng trưởng",
+      "chu_de": "Chính sách",
+      "nguon": "CafeF Tài chính",
+      "so_nguon": 1,
+      "thoi_gian": "2026-12-28 11:40",
+      "link": "https://cafef.vn/nhin-lai-mot-nam-dieu-hanh-chinh-sach-tien-te-giu-vung-on-dinh-tao-da-tang-truong-188261228114033557.chn",
+      "diem": 26.4,
       "khan_cap": false
     }
   ]
